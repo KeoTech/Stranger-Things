@@ -1,0 +1,84 @@
+ @import url('https://fonts.googleapis.com/css2?family=Benguiat&display=swap');
+
+ body {
+     background: radial-gradient(circle at top, #300000, #000000 60%);
+ }
+
+ .font-st {
+     font-family: 'Benguiat', 'Courier New', serif;
+ }
+
+ .st-logo {
+     filter: drop-shadow(0 0 8px rgba(206, 9, 9, 0.4));
+     transition: transform 0.3s ease;
+ }
+
+ .st-logo:hover {
+     transform: scale(1.05);
+ }
+
+ .card {
+     background-color: #141414;
+     transition: transform 0.25s ease, box-shadow 0.25s ease;
+ }
+
+ .card:hover {
+     transform: scale(1.06);
+     box-shadow: 0 15px 40px rgba(206, 9, 9, 0.4);
+     z-index: 10;
+ }
+
+ .card-img-top {
+     height: 280px;
+     object-fit: cover;
+     cursor: pointer;
+ }
+
+ .card-title {
+     letter-spacing: 0.5px;
+ }
+
+ input.form-control {
+     background-color: #000;
+     color: #fff;
+     border: 1px solid #333;
+ }
+
+ input.form-control::placeholder {
+     color: #888;
+ }
+
+ .modal-content {
+     background-color: #141414;
+     color: #eee;
+ }
+
+ .modal-header {
+     border-bottom: 2px solid #ce0909;
+ }
+
+ .modal-body img {
+     box-shadow: 0 0 25px rgba(229, 9, 20, 0.5);
+ }
+
+ .page-item.active .page-link {
+     background-color: #e50914 !important;
+     border-color: #e50914 !important;
+     color: #fff !important;
+ }
+
+ .page-link {
+     background-color: #000;
+     color: #e50914;
+     border: 1px solid #333;
+ }
+
+ .page-link:hover {
+     background-color: #e50914;
+     color: #fff;
+ }
+
+ #themeToggle:focus {
+     outline: none;
+     box-shadow: none;
+ }
